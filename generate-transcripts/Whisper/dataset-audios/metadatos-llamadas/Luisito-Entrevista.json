@@ -1,0 +1,38 @@
+{
+  "callId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "conversationStart": "2024-01-15T10:30:45.123Z",
+  "conversationEnd": "2024-01-15T10:45:22.456Z",
+  "durationSeconds": 877,
+  "participants": [
+    {
+      "participantName": "Maria Rodriguez",
+      "purpose": "agent",
+      "sessions": [
+        {
+          "direction": "inbound",
+          "mediaType": "voice",
+          "ani": "+573001234567",
+          "dnis": "+571800123456",
+          "address": "+573001234567"
+        }
+      ]
+    },
+    {
+      "participantName": "Carlos Mendoza",
+      "purpose": "customer",
+      "sessions": [
+        {
+          "direction": "inbound",
+          "mediaType": "voice",
+          "ani": "+573001234567",
+          "dnis": "+571800123456"
+        }
+      ]
+    }
+  ],
+  "queueId": "queue-456",
+  "recordingId": "recording-123456789",
+  "recordingUrl": "https://api.mypurecloud.com/api/v2/recordings/recording-123456789",
+  "wrapUpCode": "sale",
+  "wrapUpNote": "Cliente interesado en producto premium"
+}
