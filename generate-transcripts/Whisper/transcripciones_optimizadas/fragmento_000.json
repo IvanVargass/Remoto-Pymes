@@ -1,0 +1,39 @@
+{
+  "callId": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+  "conversationStart": "2024-01-15T10:30:45.123Z",
+  "conversationEnd": "2024-01-15T10:45:22.456Z",
+  "durationSeconds": 877,
+  "participants": [
+    {
+      "participantName": "Maria Rodriguez",
+      "purpose": "agent",
+      "sessions": [
+        {
+          "direction": "inbound",
+          "mediaType": "voice",
+          "ani": "+573001234567",
+          "dnis": "+571800123456",
+          "address": "+573001234567"
+        }
+      ]
+    },
+    {
+      "participantName": "Carlos Mendoza",
+      "purpose": "customer",
+      "sessions": [
+        {
+          "direction": "inbound",
+          "mediaType": "voice",
+          "ani": "+573001234567",
+          "dnis": "+571800123456"
+        }
+      ]
+    }
+  ],
+  "queueId": "queue-456",
+  "recordingId": "recording-123456789",
+  "recordingUrl": "https://api.mypurecloud.com/api/v2/recordings/recording-123456789",
+  "wrapUpCode": "sale",
+  "wrapUpNote": "Cliente interesado en producto premium",
+  "transcription": "Bueno, uno de los creadores de contenido más grande del mundo hispano con más de 128 millones de seguidores y sigue creciendo. Quiero que ya perdiste la cuenta, no? Sí, la verdad, no hay en entrevistas. Luego me dicen números curiosos que yo digo no, no sé bien de dónde lo sacaron del fundillo. Bueno, porque están saliendo de todas partes del mundo y no solamente latinos, porque tu video también están ahora en inglés, están en español y estás viajando el mundo entero desde el Polo Norte hasta Cambodia. Estuviste en Cuba. Quiero hablar acerca de tu visita a Cuba. Sí, claro. Gracias por tus videos en Cuba. Fue tu último viaje. No, ya tiene unos dos meses eso, pero sí ha sido de mis recientes más sonados, sin duda. Vamos a comenzar, Luisito, con tu nombre. ¿Quién te apoda, quién te bautiza con el nombre de Luisito Comunica? pues la neta yo mismo o sea fue oye primero que nada gracias por tenerme aquí bienvenido te lo dije enrique pero es que ya estuvimos platicando un ratote tras bambalinas con el micro apagado y te doy las gracias perdona que te interrumpa porque vienes y vamos a hablar de tu nuevo proyecto de gran malo así deberían de ser todos los invito julio de ahora en adelante todos los invitados tienen que traer un licor tenemos que traer alcohol esta es la nueva moda aquí vamos a hablar de tu nuevo proyecto pero bueno ok Luisito comunica. No es necesario los audífonos. No, está en tu casa lo que tú quieras. Es que se siente como aislado el sonido y aquí te escucho perfecto, así te escucho re bien. Pues mira, me puse yo solito el nombre, lo que pasó fue que pues como desde que tenía chance mis 15, mis 14, como que en la escuela y tal me decían Luisito, o sea como que así me decían, todos sí me conocían, entonces por eso es que pues Luisito y como yo estaba estudiando la carrera de comunicación como que hay uno de los primeros cosas que te enseñan es que en el mundo todo comunica sabes y aunque estés callado aunque estés este no sé aunque nada más hagas señas con las manos estás comunicando entonces yo dije yo voy a ser Luisito comunica y de ahí nació básicamente que cool te recuerda tu primer proyecto en vivo tú soñaba con hacer que pues yo así de chiquito de chiquito yo soñaba con ser escritor por ejemplo era lo que me lo que me llamaba la atención y ya después pues como que le fui agarrando amor a las cámaras al vídeo todo eso perdiendo la pena exacto como perdiendo la pena cómodo exactamente sí y pues básicamente así fue como fue naciendo la situación te recuerda tu primer millón de seguidores y qué plataforma fue tu primera sí claro en youtube sin duda siempre youtube siempre ha sido mi fuerte las demás redes son son de apoyo para mí la verdad el fuerte es otras plataformas para apoyar tu proyecto principal si estoy activo en todas la verdad pero pero si mi principal principal es youtube un tiempo intenté hacer contenido exclusivo para facebook pero no paga tan bien la verdad o sea no no me valía tanto entonces simplemente ahora resubo clips y el lonely fans ese algún día mira algún día si algún día está esperando si algún día me endeudó ahí estará mi ahí estará el nepesaurio para rescatar que tienes esa opción exactamente para sacarme de deudas y tu primer millón entonces que sentiste en ese entonces y ahí te diste cuenta guau esto va para grande pues fue justamente yo creo que ya tiene un ratote como por ahí de 2015 2016 yo creo fue mi primer millón de seguidores y estuvo muy chido sobre todo porque en aquel entonces vaya el millón de seguidores era algo bastante big deal o sea no hoy en día siento que ya es mucho más común escuchar un millón de seguidores en ese entonces era algo como nuevo sabes este si fui de los primeros tal vez que se yo cien en el mundo o algo así cosa que la verdad súper especial y si me acuerdo que en aquel entonces era algo nuevo también esto de las placas de youtube ¿Qué te mandaban? Tu plaquita especial y tu cartita y todo esto. Ya con la cantidad de suscriptores que tienes tú en YouTube, ¿cuál es el color que tienes? ¿Cuál es la...? Pues, fíjate que ahorita... ¿Cuántas placas son? Ya perdiste la cuenta. No, no, no. Fíjate que yo hasta eso tengo de las más sencillas hoy en día. Vaya, yo ahorita estoy por debajo de los 50, entonces tengo ahorita la de 10 millones, que es la de diamante. pero ahí es donde yo no entiendo porque he visto casos en los que les dan a los 50 millones otra placa como especial por ejemplo que si a PewDiePie en su tiempo le hicieron unos puñitos me acuerdo como y era la placa esmeralda pero luego vi que por ejemplo a MrBeast esa misma se la dieron hasta los 100 entonces no sé qué define y digo a MrBeast de allá básicamente le están inventando placas o sea ya pero tú estás a ese mismo nivel Luisito No, que dices, no manches, no, ese wey tiene creo que ya 400 millones de suscriptores o algo así, no, es otro nivel Y si, siento que ya nomas inventan placas para dárselas a él Porque si he conocido a otros hispanos que por ejemplo"
+}
